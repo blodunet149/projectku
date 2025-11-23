@@ -1,0 +1,26 @@
+name = "projectku"
+main = "src/index.js"
+compatibility_date = "2025-10-25"
+
+# Cloudflare configuration
+account_id = "ab6e76cc77aecf2ee1880292fb6f3b19"
+zone_id = "ab6e76cc77aecf2ee1880292fb6f3b19"
+
+# Environment variables
+[vars]
+CLOUDFLARE_API_TOKEN = "gYiXnInKpZC93muX-LPV2eeRJUJM0Eh3bOAe47Pf"
+ENVIRONMENT = "production"
+
+# Routes for your worker
+routes = [
+  { pattern = "app2.hijrah-attauhid.orid/*", zone_id = "ab6e76cc77aecf2ee1880292fb6f3b19" }
+]
+
+# Environment-specific configuration
+[env.staging]
+name = "projectku"
+vars = { ENVIRONMENT = "staging" }
+
+[env.production]
+name = "projectkuPro"
+vars = { ENVIRONMENT = "production" }

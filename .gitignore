@@ -1,0 +1,36 @@
+# Environment variables
+.env
+.cfenv
+.env.local
+.env.development
+.env.production
+
+# Cloudflare configuration
+cloudflare.config.json
+
+# Dependencies
+node_modules/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.nib
+*~.nib
+
+# Temporary files
+tmp/
+temp/
+.vscode
+.idea
+
+# Wrangler files
+.wrangler/
+_dist/
+dist/
